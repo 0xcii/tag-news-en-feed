@@ -1,10 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-10T23:47:58.466Z</id>
+    <id>urn:2026-12-11T14:03:35.253Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-10T23:47:58.466Z</updated>
+    <updated>2026-12-11T14:03:35.253Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Morning Minute: Crypto’s Race to Post-Quantum Accelerates]]></title>
+        <id>https://decrypt.co/?p=385003</id>
+        <link href="https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates"/>
+        <updated>2026-12-11T13:33:44.000Z</updated>
+        <summary type="html"><![CDATA[Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.]]></summary>
+        <author>
+            <name>Tyler Warner</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears]]></title>
+        <id>https://decrypt.co/?p=385001</id>
+        <link href="https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears"/>
+        <updated>2026-12-11T12:37:49.000Z</updated>
+        <summary type="html"><![CDATA[Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads]]></title>
+        <id>https://decrypt.co/?p=384997</id>
+        <link href="https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads"/>
+        <updated>2026-12-11T11:35:15.000Z</updated>
+        <summary type="html"><![CDATA[Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today]]></title>
+        <id>https://decrypt.co/?p=384994</id>
+        <link href="https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"/>
+        <updated>2026-12-11T10:01:56.000Z</updated>
+        <summary type="html"><![CDATA[Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike]]></title>
         <id>https://decrypt.co/?p=384992</id>
@@ -333,46 +373,6 @@
         <summary type="html"><![CDATA[Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.]]></summary>
         <author>
             <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US]]></title>
-        <id>https://decrypt.co/?p=384792</id>
-        <link href="https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us"/>
-        <updated>2026-12-08T14:01:02.000Z</updated>
-        <summary type="html"><![CDATA[The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan]]></title>
-        <id>https://decrypt.co/?p=384812</id>
-        <link href="https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"/>
-        <updated>2026-12-08T13:18:00.000Z</updated>
-        <summary type="html"><![CDATA[The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.]]></summary>
-        <author>
-            <name>Tyler Warner</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report]]></title>
-        <id>https://decrypt.co/?p=384809</id>
-        <link href="https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report"/>
-        <updated>2026-12-08T11:59:29.000Z</updated>
-        <summary type="html"><![CDATA[The European Commission says KuCoin has been "significantly frustrating" sanctions, a day after Austria's regulator halted its EU operations.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach]]></title>
-        <id>https://decrypt.co/?p=384801</id>
-        <link href="https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"/>
-        <updated>2026-12-08T10:52:16.000Z</updated>
-        <summary type="html"><![CDATA[The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
         </author>
     </entry>
 </feed>
